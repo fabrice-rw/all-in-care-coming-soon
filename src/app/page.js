@@ -29,7 +29,7 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-black text-white font-[family-name:var(--font-geist-sans)] relative overflow-hidden">
+    <div className="relative flex min-h-[100dvh] w-full items-center justify-center overflow-hidden bg-black text-white font-[family-name:var(--font-geist-sans)] pb-6 sm:pb-8 md:pb-10">
       {/* Animated grid background */}
       <div className="absolute inset-0 opacity-20">
         <div 
@@ -69,14 +69,14 @@ export default function Home() {
              style={{ top: '70%', animation: 'scan 8s ease-in-out infinite reverse' }}></div>
       </div>
 
-      <div className="text-center px-6 max-w-4xl relative z-10">
+      <main className="relative z-10 w-full max-w-6xl px-4 py-4 pb-6 text-center sm:px-6 sm:py-6 sm:pb-8 lg:px-8 lg:pb-10">
         {/* Main title with glitch effect */}
         <div className={`relative ${glitchEffect ? 'animate-pulse' : ''}`}>
-          <h1 className="text-6xl md:text-8xl font-bold tracking-wider mt-12 mb-8 relative">
+          <h1 className="relative mb-4 mt-2 text-4xl font-bold tracking-wider sm:mb-6 sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl">
             <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent">
               ALL IN CARE
             </span>
-            <span className="block text-2xl md:text-3xl font-light text-gray-400 mt-2 tracking-[0.3em]">
+            <span className="mt-2 block text-xl font-light tracking-[0.3em] text-gray-400 sm:text-2xl md:text-3xl">
               L T D
             </span>
             {/* Holographic overlay */}
@@ -85,10 +85,10 @@ export default function Home() {
         </div>
         
         {/* Terminal-style rotating text */}
-        <div className="h-20 mb-8 flex items-center justify-center bg-black/50 border border-cyan-500/30 rounded-lg backdrop-blur-sm">
-          <div className="flex items-center space-x-2">
+        <div className="mb-4 flex min-h-[4.5rem] items-center justify-center rounded-lg border border-cyan-500/30 bg-black/50 px-3 py-3 backdrop-blur-sm sm:mb-6 sm:px-4">
+          <div className="flex items-center space-x-2 text-center">
             <span className="text-green-400 font-mono"></span>
-            <p className={`text-lg md:text-xl font-mono text-cyan-300 transition-opacity duration-300 ${isVisible ? 'opacity-100' : 'opacity-0'}`}>
+            <p className={`text-sm font-mono text-cyan-300 transition-opacity duration-300 sm:text-base md:text-lg ${isVisible ? 'opacity-100' : 'opacity-0'}`}>
               {sciFiHints[currentText]}
             </p>
             <span className="w-2 h-5 bg-cyan-400 animate-pulse"></span>
@@ -96,7 +96,7 @@ export default function Home() {
         </div>
 
         {/* System status indicators */}
-        <div className="mb-12 grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+        <div className="mb-6 grid grid-cols-1 gap-3 text-sm sm:mb-8 md:grid-cols-3">
           <div className="bg-gray-900/50 border border-green-500/30 rounded-lg p-4 backdrop-blur-sm">
             <div className="flex items-center justify-between mb-2">
               <span className="text-green-400 font-mono">SOFTWARE_CORE</span>
@@ -134,18 +134,18 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="mb-8 p-4 bg-gray-900/30 border border-cyan-500/20 rounded-lg backdrop-blur-sm">
-          <p className="text-xl font-light mb-2 text-gray-200">
+        <div className="mb-6 rounded-lg border border-cyan-500/20 bg-gray-900/30 p-4 backdrop-blur-sm sm:mb-8">
+          <p className="mb-2 text-base font-light text-gray-200 sm:text-lg md:text-xl">
             <span className="text-cyan-400 font-mono">[TRANSMISSION]</span> SOMETHING EXTRAORDINARY IS MATERIALIZING
           </p>
-          <p className="text-sm text-gray-400 font-mono">
+          <p className="text-xs text-gray-400 font-mono sm:text-sm">
             QUANTUM ENTANGLEMENT WITH THE FUTURE... ESTABLISHING CONNECTION...
           </p>
         </div>
 
-        <div className="space-y-6">
-          <div className="bg-black/50 border border-cyan-500/30 rounded-lg p-4 backdrop-blur-sm">
-            <p className="text-lg font-mono text-cyan-300 mb-2">
+        <div className="space-y-4 sm:space-y-6">
+          <div className="rounded-lg border border-cyan-500/30 bg-black/50 p-4 backdrop-blur-sm">
+            <p className="mb-2 text-base font-mono text-cyan-300 sm:text-lg">
               <span className="text-green-400">CONTACT_PROTOCOL:</span>
             </p>
             <a href="mailto:info@allincare.rw" className="text-cyan-200 hover:text-cyan-100 transition-colors font-mono underline decoration-dotted">
@@ -153,16 +153,16 @@ export default function Home() {
             </a>
           </div>
           
-          <div className="flex flex-col sm:flex-row gap-4 items-center justify-center">
+          <div className="flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
             <button
               onClick={() => window.location.href = "mailto:info@allincare.rw"}
-              className="px-8 py-4 bg-gradient-to-r from-cyan-500 to-blue-600 text-black rounded-lg text-lg font-bold hover:from-cyan-400 hover:to-blue-500 transition-all transform hover:scale-105 shadow-lg shadow-cyan-500/25 border border-cyan-300"
+              className="w-full rounded-lg border border-cyan-300 bg-gradient-to-r from-cyan-500 to-blue-600 px-6 py-3 text-base font-bold text-black shadow-lg shadow-cyan-500/25 transition-all hover:scale-[1.02] hover:from-cyan-400 hover:to-blue-500 sm:w-auto sm:px-8 sm:py-4 sm:text-lg"
             >
               INITIATE CONTACT
             </button>
             <button
               onClick={() => window.location.href = "tel:+250788513004"}
-              className="px-8 py-4 bg-transparent border-2 border-cyan-500 text-cyan-300 rounded-lg text-lg font-bold hover:bg-cyan-500/10 hover:text-cyan-200 transition-all font-mono"
+              className="w-full rounded-lg border-2 border-cyan-500 bg-transparent px-6 py-3 text-base font-bold font-mono text-cyan-300 transition-all hover:bg-cyan-500/10 hover:text-cyan-200 sm:w-auto sm:px-8 sm:py-4 sm:text-lg"
             >
               VOICE_LINK: +250788513004
             </button>
@@ -170,15 +170,14 @@ export default function Home() {
         </div>
 
         {/* System info footer */}
-        <div className="mt-16 p-4 bg-black/30 border-t border-cyan-500/20 rounded-lg backdrop-blur-sm">
-          <div className="text-xs text-gray-500 space-y-1 font-mono">
-            <p><span className="text-cyan-400">LOCATION:</span> KIGALI.RWANDA.EARTH</p>
-            <p><span className="text-cyan-400">ESTABLISHED:</span> 2022</p>
-            <p><span className="text-cyan-400">TAX_IDENTIFICATION_NUMBER [TIN]:</span> 120938896</p>
+        <footer className="mt-6 rounded-lg border-t border-cyan-500/20 bg-black/30 p-4 pb-6 text-center backdrop-blur-sm sm:mt-8 sm:p-5 sm:pb-8 md:mt-10 md:pb-10">
+          <div className="space-y-1 text-[0.65rem] text-gray-400 font-mono sm:text-xs md:text-sm">
+            <p><span className="text-cyan-400">LOCATION:</span> KIGALI, RWANDA</p>
+            <p><span className="text-cyan-400">CONTACT:</span> info@allincare.rw • +250 788 513 004</p>
             <p><span className="text-green-400">STATUS:</span> OPERATIONAL • <span className="text-cyan-400">READY FOR PROJECTS</span></p>
           </div>
-        </div>
-      </div>
+        </footer>
+      </main>
 
       <style jsx>{`
         @keyframes scan {
